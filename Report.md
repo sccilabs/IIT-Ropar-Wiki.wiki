@@ -10,10 +10,12 @@ point that seems to be methodologically sound, covering eight
 different motivations for contributing to Wikipedia.
 
 The motivations Nov tested in his survey are:
-* Protective: Addressing personal problems, such as guilt at being more fortunate than others
+* Protective: Addressing personal problems, such as guilt at being more fortunate 
+than others
 * Values: Altruism and humanitarian concerns
 * Career: Preparing for a new career or signaling knowledge to potential employers
-* Social: Responding to requests by friends or attempting to engage in an activity viewed favorably by important others
+* Social: Responding to requests by friends or attempting to engage in an activity 
+viewed favorably by important others
 * Understanding: Chances to learn new things
 * Enhancement: Ego needs and public exhibition of knowledge
 * Ideology: Ideological concerns, such as belief that information should be free
@@ -23,6 +25,7 @@ A survey was conducted to find out which motivation works well.
 Overall, the top motivations were found to be Fun and Ideology,
 whereas Social, Career, and Protective were not found to be strong
 motivations for contribution.
+
 The Fun motivation is a case where there is both
 high ranking of the motivation and a strong, significant
 correlation between motivation and contribution
