@@ -41,12 +41,12 @@ there.
 ### MediaWiki Installation
 * Installed WAMP server and MediaWiki.
 * Learned to make my own wiki. 
-### Internship Experiences
+### Internship Experiences wiki page
 * Created the questionnaire to be filled by the the students of batch of 2015 who
 did their internship at various places. The form contained various questions related to 
 their internship, place, food etc.
 * Created the wiki page on IITRpr wiki that listed the internship experiences collected by my teammate. 
-### Senior Survey 2018
+### Senior Survey 2018 wiki page
 * Created the Google form which contains various questions for the senior batch (2014,2013,2012).
 Questions were related to their present life and their time at IIT.
 * Created the wiki page that shows graphs of various trends.
